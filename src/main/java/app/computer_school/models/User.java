@@ -1,6 +1,5 @@
 package app.computer_school.models;
 
-import app.computer_school.mappers.UserMapper;
 import app.computer_school.system.database.DBAL;
 import app.computer_school.system.database.IModelMapper;
 import app.computer_school.system.database.QueryBuilder;
@@ -47,7 +46,7 @@ public class User extends Model {
 
     @Override
     public IModelMapper<? extends Model> getMapper() {
-        return new UserMapper(); // Возвращает свой маппер
+        return new IModelMapper.UserMapper(); // Возвращает свой маппер
     }
 
     public static QueryBuilder<User> query() {
